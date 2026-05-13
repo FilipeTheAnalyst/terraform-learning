@@ -14,5 +14,5 @@ provider "cloudflare" {
 
 resource "cloudflare_r2_bucket" "first_bucket" {
   account_id = var.cloudflare_account_id
-  name       = "first-bucket"
+  name       = "first-bucket-2-1"
 }
